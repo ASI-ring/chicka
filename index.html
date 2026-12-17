@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IndieForge — Платформа для разработчиков игр</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236366f1'/><text x='50%' y='62%' font-size='55' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>IF</text></svg>">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 text-xl font-bold tracking-tight hover:opacity-90 transition">
+        <span class="w-8 h-8 rounded-lg bg-indigo-500 flex items-center justify-center text-sm font-extrabold">IF</span>
+        <span>IndieForge</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#features" class="hover:text-white transition">Возможности</a>
+        <a href="dashboard.html" class="hover:text-white transition">Кабинет</a>
+        <a href="#about" class="hover:text-white transition">О проекте</a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="login.html" class="btn-outline px-4 py-2 rounded-lg text-sm font-medium focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          Войти
+        </a>
+        <a href="register.html" class="btn-primary px-4 py-2 rounded-lg text-sm font-medium focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          Регистрация
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="hero-section py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+      <div class="hero-glow"></div>
+      <div class="max-w-7xl mx-auto text-center animate-fade-in">
+        <span class="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider uppercase rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+          Учебный проект 2026
+        </span>
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6">
+          Создавай и запускай <span class="text-indigo-400">инди-игры</span> быстрее
+        </h1>
+        <p class="max-w-2xl mx-auto text-slate-400 text-base sm:text-lg mb-8">
+          Единое пространство для хранения 3D-ассетов, документации, трекинга задач и публикации прототипов без лишнего шума.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="register.html" class="btn-primary px-8 py-3 rounded-xl font-semibold text-base focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            Начать бесплатно
+          </a>
+          <a href="login.html" class="btn-outline px-8 py-3 rounded-xl font-semibold text-base focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            Уже есть аккаунт
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="text-center mb-12">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-3">Ключевые инструменты</h2>
+        <p class="text-slate-400">Всё, что нужно для комфортной работы над проектом в команде или соло.</p>
+      </div>
+
+      <div class="custom-grid">
+        <article class="feature-card">
+          <span class="card-badge">Популярно</span>
+          <img src="https://placehold.co/600x360/1e293b/6366f1?text=3D+Assets" alt="Хранилище 3D-моделей и текстур" class="w-full h-44 object-cover rounded-lg mb-4">
+          <h3 class="text-xl font-semibold mb-2">Библиотека ассетов</h3>
+          <p class="text-slate-400 text-sm">
+            Разделяйте персонажей, окружение и пропсы по модулям с удобной навигацией и версионированием файлов.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <img src="https://placehold.co/600x360/1e293b/818cf8?text=Devlog+%26+Tasks" alt="Трекер задач и девлоги проекта" class="w-full h-44 object-cover rounded-lg mb-4">
+          <h3 class="text-xl font-semibold mb-2">Трекер задач и девлог</h3>
+          <p class="text-slate-400 text-sm">
+            Фиксируйте прогресс по спринтам, описывайте новые механики и делитесь сборками с тестерами.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="card-badge">Новое</span>
+          <img src="https://placehold.co/600x360/1e293b/a5b4fc?text=Team+Hub" alt="Командная работа и обмен билдами" class="w-full h-44 object-cover rounded-lg mb-4">
+          <h3 class="text-xl font-semibold mb-2">Командный хаб</h3>
+          <p class="text-slate-400 text-sm">
+            Управляйте ролями участников, оставляйте комментарии к сценам и следите за дедлайнами.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <div class="bg-slate-800/50 border border-slate-700 rounded-2xl p-8 text-center">
+        <h2 class="text-xl sm:text-2xl font-bold mb-2">Чистый стек: HTML5 + CSS3 + Tailwind</h2>
+        <p class="text-slate-400 text-sm max-w-xl mx-auto">
+          Проект создан без собственного JavaScript и тяжёлых фреймворков. Полная адаптивность, семантическая вёрстка и встроенная HTML-валидация.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 py-8 px-4 sm:px-6 lg:px-8 text-center text-sm text-slate-400">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>&copy; 2026 IndieForge. Все права защищены.</p>
+      <div class="flex gap-6">
+        <a href="login.html" class="hover:text-white transition">Вход</a>
+        <a href="register.html" class="hover:text-white transition">Регистрация</a>
+        <a href="dashboard.html" class="hover:text-white transition">Кабинет</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
